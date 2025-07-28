@@ -1,4 +1,4 @@
-# Introduction
+# 1. Introduction
 ## 1.1. Product perspective
 Nuestro software es una herramienta para restaurantes que necesitan llevar un control eficiente de los platillos vendidos en mesa, para recoger y a domicilio.
 Permite al usuario operar solo con el mouse, seleccionar el tipo de venta, agregar productos y visualizar el estado de las mesas mediante una interfaz visual.
@@ -14,7 +14,7 @@ El producto está dirigido principalmente al personal operativo de restaurantes,
 El sistema está pensado para funcionar en equipos con conexión a internet y periféricos básicos (pantalla y mouse). No requiere integración con otras aplicaciones, ni soporta operación en paralelo con otros sistemas. No cuenta con funciones de auditoría o protocolos de comunicación especializados.
 Aunque no es una aplicación crítica, debe ofrecer estabilidad y protección básica de datos. Está diseñado para ser fácil de usar en entornos de trabajo dinámicos, sin necesidad de experiencia técnica avanzada.
 
-# References
+# 2. References
 Este sistema se desarrolla sin necesidad de APIs externas, por lo tanto, no se generan costos adicionales por consumo de servicios. Sin embargo, si en un futuro se desea implementar facturación en línea o conexión con plataformas de domicilios, podrían añadirse algunos costos por servicios externos o alojamiento web.
 Sabemos que muchos restaurantes enfrentan dificultades al registrar sus ventas de manera rápida y organizada. Nuestro sistema busca solucionar eso con una herramienta visual, fácil de usar y que no requiera conocimientos técnicos para operarla.
 Durante el desarrollo, utilizaremos tecnologías accesibles, populares y fáciles de integrar, pensadas para garantizar compatibilidad, rapidez de desarrollo y buena experiencia de usuario. Estas son:
