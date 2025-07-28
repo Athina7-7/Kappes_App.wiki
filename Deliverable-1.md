@@ -1,5 +1,37 @@
 # Introduction
-## 1.1 Propósito
-Nuestro software es una herramienta diseñada para restaurantes que buscan llevar un control eficiente y visual de los platillos vendidos durante el día. Facilita el registro de ventas tanto en mesa, como para recoger o a domicilio, permitiendo al usuario operar exclusivamente con el mouse.
+## 1.1. Product perspective
+Nuestro software es una herramienta para restaurantes que necesitan llevar un control eficiente de los platillos vendidos en mesa, para recoger y a domicilio.
+Permite al usuario operar solo con el mouse, seleccionar el tipo de venta, agregar productos y visualizar el estado de las mesas mediante una interfaz visual.
+Se conecta con una base de datos para registrar pedidos y puede adaptarse a la distribución física del restaurante.
 
-El sistema busca optimizar el tiempo de registro, minimizar errores y ofrecer una interfaz intuitiva para organizar mesas, seleccionar productos y gestionar distintos tipos de venta con precios diferenciados.
+## 1.2. Product functions
+El sistema permitirá registrar ventas en mesa, para recoger y a domicilio, diferenciando automáticamente el precio según la modalidad. El usuario podrá seleccionar los productos mediante menús desplegables y operar toda la interfaz utilizando únicamente el mouse. También se incluirá una visualización gráfica del restaurante, donde será posible gestionar las mesas mediante ilustraciones arrastrables. Además, se podrán agregar varios productos a un mismo pedido de manera rápida y secuencial, y se generarán reportes diarios de ventas organizados por tipo de servicio y por mesa.
+
+## 1.3. User characteristics
+El producto está dirigido principalmente al personal operativo de restaurantes, como meseros, cajeros o administradores. Se espera que los usuarios tengan conocimientos básicos en el uso de computadores, aunque no se requiere experiencia técnica avanzada, ya que la interfaz está diseñada para ser completamente visual y operada solo con el mouse. Esto facilita su uso incluso para personas con poca familiaridad con sistemas digitales. Además, el diseño busca ser accesible para usuarios con dificultades para escribir o que prefieren una navegación rápida sin teclado, mejorando la usabilidad en entornos de trabajo dinámicos y de alta rotación de personal.
+
+## 1.4. Limitations
+El sistema está pensado para funcionar en equipos con conexión a internet y periféricos básicos (pantalla y mouse). No requiere integración con otras aplicaciones, ni soporta operación en paralelo con otros sistemas. No cuenta con funciones de auditoría o protocolos de comunicación especializados.
+Aunque no es una aplicación crítica, debe ofrecer estabilidad y protección básica de datos. Está diseñado para ser fácil de usar en entornos de trabajo dinámicos, sin necesidad de experiencia técnica avanzada.
+
+# References
+Este sistema se desarrolla sin necesidad de APIs externas, por lo tanto, no se generan costos adicionales por consumo de servicios. Sin embargo, si en un futuro se desea implementar facturación en línea o conexión con plataformas de domicilios, podrían añadirse algunos costos por servicios externos o alojamiento web.
+Sabemos que muchos restaurantes enfrentan dificultades al registrar sus ventas de manera rápida y organizada. Nuestro sistema busca solucionar eso con una herramienta visual, fácil de usar y que no requiera conocimientos técnicos para operarla.
+Durante el desarrollo, utilizaremos tecnologías accesibles, populares y fáciles de integrar, pensadas para garantizar compatibilidad, rapidez de desarrollo y buena experiencia de usuario. Estas son:
+
+HTML5 – estructura del sitio. [Documentación HTML5](https://developer.mozilla.org/es/docs/Web/HTML)
+
+CSS3 – estilos básicos.
+
+Bootstrap 5 – para crear una interfaz moderna, adaptable y visualmente clara sin mucho esfuerzo.
+
+JavaScript – para interacción dinámica en la interfaz.
+
+jQuery – facilita acciones DOM simples.
+
+PHP o Node.js – para manejar el backend.
+
+MySQL o PostgreSQL – como base de datos para registrar ventas.
+
+XAMPP o WAMP  – para probar el sistema localmente de forma rápida.
+
