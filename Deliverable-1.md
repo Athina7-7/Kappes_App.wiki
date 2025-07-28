@@ -21,17 +21,17 @@ Durante el desarrollo, utilizaremos tecnologías accesibles, populares y fácile
 
 HTML5 – estructura del sitio. [Documentación HTML5](https://developer.mozilla.org/es/docs/Web/HTML)
 
-CSS3 – estilos básicos.
+CSS3 – estilos básicos. [Documentación CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
-Bootstrap 5 – para crear una interfaz moderna, adaptable y visualmente clara sin mucho esfuerzo.
+Bootstrap 5 – para crear una interfaz moderna, adaptable y visualmente clara sin mucho esfuerzo. [Documentación Bootstrap](https://www.w3schools.com/bootstrap5/index.php)
 
-JavaScript – para interacción dinámica en la interfaz.
+JavaScript – para interacción dinámica en la interfaz. [Documentación JavaScript](https://www.w3schools.com/js/default.asp)
 
-jQuery – facilita acciones DOM simples.
+jQuery – facilita acciones DOM simples. [Documentación jQuery](https://www.w3schools.com/jquery/default.asp)
 
-PHP o Node.js – para manejar el backend.
+PHP o Node.js – para manejar el backend. [Documentación PHP](https://www.w3schools.com/php/default.asp) o [Documentación Node.js](https://www.w3schools.com/nodejs/default.asp)
 
-MySQL o PostgreSQL – como base de datos para registrar ventas.
+MySQL o PostgreSQL – como base de datos para registrar ventas. [Documentación MySQL](https://www.w3schools.com/mysql/default.asp) o [Documentación PostgreSQL](https://www.w3schools.com/postgresql/index.php)
 
-XAMPP o WAMP  – para probar el sistema localmente de forma rápida.
+XAMPP o WAMP  – para probar el sistema localmente de forma rápida. 
 
