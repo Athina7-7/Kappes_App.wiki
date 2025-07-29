@@ -33,5 +33,5 @@ PHP o Node.js – para manejar el backend. [Documentación PHP](https://www.w3sc
 
 MySQL o PostgreSQL – como base de datos para registrar ventas. [Documentación MySQL](https://www.w3schools.com/mysql/default.asp) o [Documentación PostgreSQL](https://www.w3schools.com/postgresql/index.php)
 
-XAMPP o WAMP  – para probar el sistema localmente de forma rápida. 
+XAMPP o WAMP  – para probar el sistema localmente de forma rápida.
 
