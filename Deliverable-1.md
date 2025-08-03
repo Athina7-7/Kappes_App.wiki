@@ -36,4 +36,4 @@ MySQL o PostgreSQL – como base de datos para registrar ventas. [Documentación
 XAMPP o WAMP  – para probar el sistema localmente de forma rápida.
 
 # 3. Specific requirements
-## 1. Interfaz mouse-driven: El sistema debe operar exclusivamente con el mouse, sin requerir el uso del teclado, para garantizar rapidez y simplicidad en entornos dinámicos del restaurante.
+**1. Interfaz mouse-driven:** El sistema debe operar exclusivamente con el mouse, sin requerir el uso del teclado, para garantizar rapidez y simplicidad en entornos dinámicos del restaurante.
