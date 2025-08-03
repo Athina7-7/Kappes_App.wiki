@@ -36,5 +36,13 @@ MySQL o PostgreSQL – como base de datos para registrar ventas. [Documentación
 XAMPP o WAMP  – para probar el sistema localmente de forma rápida.
 
 # 3. Specific requirements
-## 3.3. Logical database requirements
+## 3.4. Constraints
 **1. Interfaz mouse-driven:** El sistema debe operar exclusivamente con el mouse, sin requerir el uso del teclado, para garantizar rapidez y simplicidad en entornos dinámicos del restaurante.
+
+**2. Conexión a internet:** El sistema requiere una conexión a internet estable para operar en su versión web, ya que depende de un servidor para procesar y almacenar datos.
+
+**3. Tecnologías específicas:** El proyecto de desarrollará utilizando HTML5, CSS3, Bootstrap 5, JavaScript, jQuery, Node.js con Express, MySQL y XAMPP, limitando la elección de otras tecnologías o frameworks.
+
+**4. Presupuesto limitado:** Como proyecto académico para un restaurante familiar, no se pueden incurrir en costos adicionales por servicios externos (APIs, hosting premium, licencias de software). Por lo tanto, se deberá usar herramientas gratuitas para su desarrollo.
+
+**5. Hardware básico:** El sistema debe funcionar en computadoras con especificaciones mínimas (pantalla, mouse, navegador moderno), sin depender de dispositivos móviles o hardware especializado.
