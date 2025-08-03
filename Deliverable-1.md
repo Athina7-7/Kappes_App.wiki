@@ -36,6 +36,20 @@ MySQL o PostgreSQL – como base de datos para registrar ventas. [Documentación
 XAMPP o WAMP  – para probar el sistema localmente de forma rápida.
 
 # 3. Specific requirements
+
+## 3.3 Logical database requirements
+
+**1. Platillos:** Almacenar datos de Platillos (nombre, precios por modalidad, categoría, disponibilidad) con alta frecuencia de consulta y baja frecuencia de modificación, accesibles para lectura por meseros/cajeros y todas las operaciones por administradores.
+
+**2. Pedidos:** Registrar Pedidos con tipo de venta, precio total, fecha/hora, estado (si ya fue pagado o no), y relaciones con Platillos y Mesas, con alta frecuencia de creación/consulta y restricciones de integridad.
+
+**3. Mesas:** almacenar Mesas con nombre, estado y pedidos asociados, con alta frecuencia de actualización y acceso restringido para escritura a administradores.
+
+**4. Ventas:** Generar Ventas a partir de pedidos completados y pagados, almacenando total, tipo de venta, fecha/hora y pedido asociado, con retención de al menos 1 año.
+
+**5. Usuarios:** Gestionar Usuarios (nombre, rol del personal) con baja frecuencia de acceso, para asociar pedidos al personal que los registra, sin implicar uso por parte de clientes.
+
+
 ## 3.4. Constraints
 **1. Interfaz mouse-driven:** El sistema debe operar exclusivamente con el mouse, sin requerir el uso del teclado, para garantizar rapidez y simplicidad en entornos dinámicos del restaurante.
 
