@@ -1,106 +1,104 @@
 # 1. Introduction
 ## 1.1. Product perspective
-Nuestro software es una herramienta para restaurantes que necesitan llevar un control eficiente de los platillos vendidos en mesa, para recoger y a domicilio.
-Permite al usuario operar solo con el mouse, seleccionar el tipo de venta, agregar productos y visualizar el estado de las mesas mediante una interfaz visual.
-Se conecta con una base de datos para registrar pedidos y puede adaptarse a la distribución física del restaurante.
+Our software is a tool for restaurants that need to efficiently manage the dishes sold for dine-in, takeaway, and delivery. 
+It allows the user operate using only a mouse, select the type of sale, add products, and view the table status through a visual interface.
+It connects to a database to register orders and can adapt to the restaurant’s physical layout.
 
 ## 1.2. Product functions
-El sistema permitirá registrar ventas en mesa, para recoger y a domicilio, diferenciando automáticamente el precio según la modalidad. El usuario podrá seleccionar los productos mediante menús desplegables y operar toda la interfaz utilizando únicamente el mouse. También se incluirá una visualización gráfica del restaurante, donde será posible gestionar las mesas mediante ilustraciones arrastrables. Además, se podrán agregar varios productos a un mismo pedido de manera rápida y secuencial, y se generarán reportes diarios de ventas organizados por tipo de servicio y por mesa.
+The system will allow registering orders for dine-in, takeaway, and delivery, automatically differentiating the price according to the modality. 
+The user will be able to select products using dropdown menus and operate the entire interface using only the mouse. A graphical visualization of the restaurant will also be included, allowing the management of tables through draggable illustrations. Also, multiple products can be added to the same order quickly and sequentially, and daily sales reports will be generated, organized by service type and table.
 
 ## 1.3. User characteristics
-El producto está dirigido principalmente al personal operativo de restaurantes, como meseros, cajeros o administradores. Se espera que los usuarios tengan conocimientos básicos en el uso de computadores, aunque no se requiere experiencia técnica avanzada, ya que la interfaz está diseñada para ser completamente visual y operada solo con el mouse. Esto facilita su uso incluso para personas con poca familiaridad con sistemas digitales. Además, el diseño busca ser accesible para usuarios con dificultades para escribir o que prefieren una navegación rápida sin teclado, mejorando la usabilidad en entornos de trabajo dinámicos y de alta rotación de personal.
+The product is mainly intended for restaurant staff, such as waiters, cashiers, or managers. Users are expected to have basic computer skills, although no advanced technical knowledge is required, as the interface is designed to be entirely visual and mouse-operated. This facilitates use even for people with little familiarity with digital systems. Additionally, the design aims to be accessible for users who have difficulty typing or prefer fast navigation without a keyboard, improving usability in dynamic work environments with high staff turnover.
 
 ## 1.4. Limitations
-El sistema está pensado para funcionar en equipos con conexión a internet y periféricos básicos (pantalla y mouse). No requiere integración con otras aplicaciones, ni soporta operación en paralelo con otros sistemas. No cuenta con funciones de auditoría o protocolos de comunicación especializados.
-Aunque no es una aplicación crítica, debe ofrecer estabilidad y protección básica de datos. Está diseñado para ser fácil de usar en entornos de trabajo dinámicos, sin necesidad de experiencia técnica avanzada.
+The system is intended to run on devices with an internet connection and basic peripherals (screen and mouse). It does not require integration with other applications and does not support parallel operation with other systems. It lacks auditing functions or specialized communication protocols. Although it is not a mission-critical application, it must provide stability and basic data protection. It is designed to be easy to use in fast-paced work environments, without requiring advanced technical expertise.
 
 # 2. References
-Este sistema se desarrolla sin necesidad de APIs externas, por lo tanto, no se generan costos adicionales por consumo de servicios. Sin embargo, si en un futuro se desea implementar facturación en línea o conexión con plataformas de domicilios, podrían añadirse algunos costos por servicios externos o alojamiento web.
-Sabemos que muchos restaurantes enfrentan dificultades al registrar sus ventas de manera rápida y organizada. Nuestro sistema busca solucionar eso con una herramienta visual, fácil de usar y que no requiera conocimientos técnicos para operarla.
-Durante el desarrollo, utilizaremos tecnologías accesibles, populares y fáciles de integrar, pensadas para garantizar compatibilidad, rapidez de desarrollo y buena experiencia de usuario. Estas son:
+This system is developed without relying on external APIs; therefore, it does not incur additional costs from third-party service consumption. However, if online invoicing or integration with delivery platforms is desired in the future, some extra costs related to third-party services or web hosting might apply. We know many restaurants struggle to register their sales quickly and in an organized way. Our system aims to solve that with a visual, easy-to-use tool that does not require technical knowledge to operate. During development, we will use accessible, popular, and easy-to-integrate technologies to ensure compatibility, fast development, and a good user experience. These include:
 
-HTML5 – estructura del sitio. [Documentación HTML5](https://developer.mozilla.org/es/docs/Web/HTML)
+HTML5 – for site structure. [HTML5 documentation](https://developer.mozilla.org/es/docs/Web/HTML)
 
-CSS3 – estilos básicos. [Documentación CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS)
+CSS3 – for basic styling. [CSS3 documentation](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
-Bootstrap 5 – para crear una interfaz moderna, adaptable y visualmente clara sin mucho esfuerzo. [Documentación Bootstrap](https://www.w3schools.com/bootstrap5/index.php)
+Bootstrap 5 – to create a modern, responsive, and clean interface easily. [Bootstrap documentation](https://www.w3schools.com/bootstrap5/index.php)
 
-JavaScript – para interacción dinámica en la interfaz. [Documentación JavaScript](https://www.w3schools.com/js/default.asp)
+JavaScript –  for dynamic interface interaction. [JavaScript documentation](https://www.w3schools.com/js/default.asp)
 
-jQuery – facilita acciones DOM simples. [Documentación jQuery](https://www.w3schools.com/jquery/default.asp)
+jQuery – to simplify DOM manipulation. [jQuery documentation](https://www.w3schools.com/jquery/default.asp)
 
-PHP o Node.js – para manejar el backend. [Documentación PHP](https://www.w3schools.com/php/default.asp) o [Documentación Node.js](https://www.w3schools.com/nodejs/default.asp)
+PHP o Node.js – to handle backend logic. [PHP documentation](https://www.w3schools.com/php/default.asp) o [Documentación Node.js](https://www.w3schools.com/nodejs/default.asp)
 
-MySQL o PostgreSQL – como base de datos para registrar ventas. [Documentación MySQL](https://www.w3schools.com/mysql/default.asp) o [Documentación PostgreSQL](https://www.w3schools.com/postgresql/index.php)
+MySQL o PostgreSQL – as the database for sales registration. [MySQL documentation](https://www.w3schools.com/mysql/default.asp) o [PostgreSQL documentation](https://www.w3schools.com/postgresql/index.php)
 
-XAMPP o WAMP  – para probar el sistema localmente de forma rápida.
+XAMPP o WAMP  – for quick local testing of the system.
 
 # 3. Specific requirements
 
 ## 3.1 Functions
-1. El usuario debe poder cancelar un pedido.
-2. El usuario debe poder guardar los pedidos conforme se vayan realizando.
-3. El usuario debe poder registrarse e iniciar sesión
-4. El usuario debe poder ver el total de las ventas del momento
-5. El usuario debe poder ingresar productos extras cuando el cliente lo pida
-6. El usuario debe poder ver el total de platillos vendidos hasta el momento
-7. El usuario debe poder ingresar los pedidos con el uso del ratón.
-8. El usuario debe poder registrar los productos.
-9. El usuario debe poder registrar pedidos realizados en tienda, para recoger o domicilios.
-10. El usuario debe poder ver una lista con los productos disponibles.
-11. El usuario debe poder ver un menú desplegable.
-12. El usuario debe poder ver las mesas que hay disponibles en el local.
-13. El usuario debe poder registrar un costo adicional para cuando la orden es para domicilio o recoger en tienda.
-14. El usuario debe poder tomar los pedidos sin requerir el uso de teclado.
-15. El usuario debe poder ver el conteo de platillos y extras vendidos.
-16. El usuario debe poder filtrar las ventas según el sitio de consumo (local, recoger en tienda o domicilios).
-17. El usuario debe poder asignar roles administrativos, o de personal, en el registro del usuario
-18. El usuario debe poder editar un pedido en curso.
-19. El usuario debe poder filtrar los pedidos según su estatus de pago.
-20. El usuario debe poder ver 4 diferentes totales de ingreso según el sitio de consumo, un total general (todas las ventas), un total de ventas en el local, un total de ventas en domicilios y un total de ventas de recoger en tienda.
+1. The user must be able to cancel an order.
+2. The user must be able to save orders as they are being taken.
+3. The user must be able to register and log in.
+4. The user must be able to see the current total sales.
+5. The user must be able to add extra products upon customer request.
+6. The user must be able to view the current number of dishes sold.
+7. The user must be able to enter orders using only the mouse.
+8. The user must be able to register products.
+9. The user must be able to register orders made in-store, for pickup, or for delivery.
+10. The user must be able to see a list of available products.
+11. The user must be able to view a dropdown menu.
+12. The user must be able to see the available tables in the restaurant.
+13. The user must be able to register an additional charge for takeaway or delivery orders.
+14. The user must be able to take orders without using a keyboard.
+15. The user must be able to see the count of dishes and extras sold.
+16. The user must be able to filter sales by consumption type (dine-in, pickup, or delivery).
+17. The user must be able to assign user roles (admin or staff) during user registration.
+18. The user must be able to edit an ongoing order.
+19. The user must be able to filter orders by payment status.
+20. The user must be able to view four different revenue totals: a general total (all sales), dine-in total, delivery total, and pickup total.
 
 ## 3.2 Usability Requirements
-* **Effectiveness:** Al menos el 90% de los usuarios debe poder registrar un pedido completo sin cometer errores en su primer intento.  
-* **Efficiency:** El tiempo promedio para tomar un pedido no debe exceder los 60 segundos en la interfaz.  
-* **Satisfaction:** Al menos el 90% de los usuarios debe calificar la experiencia de uso con una puntuación de 4 sobre 5 en una encuesta posterior a la interacción.  
-* **Learnability:** Nuevos usuarios deben ser capaces de utilizar las funciones básicas del sistema (registrar un pedido y consultar productos) con 5 minutos de inducción.  
-* **Error Recovery:** El sistema debe permitir a los usuarios corregir cualquier error en un pedido en menos de 5 pasos.  
+* **Effectiveness:** At least 90% of users must be able to complete an order without errors on their first attempt.  
+* **Efficiency:** The average time to place an order must not exceed 60 seconds through the interface. 
+* **Satisfaction:** At least 90% of users must rate the user experience with a score of 4 out of 5 stars in a post-use survey.
+* **Learnability:** New users must be able to perform basic functions (register an order and consult products) after a 5-minute introduction.  
+* **Error Recovery:** The system must allow users to correct any order error in fewer than 5 steps.
 
 ## 3.3 Logical database requirements
 
-**1. Platillos:** Almacenar datos de Platillos (nombre, precios por modalidad, categoría, disponibilidad) con alta frecuencia de consulta y baja frecuencia de modificación, accesibles únicamente para los meseros y los administradores (dueños del restaurante).
+**1. Dishes:** Store data of dishes (name, pricing by type, category, availability) with high consult frequency and low modification frequency, accessible only to waiters and managers (restaurant owners).
 
-**2. Pedidos:** Registrar Pedidos con tipo de venta, precio total, fecha/hora, estado (si ya fue pagado o no), y relaciones con Platillos y Mesas, con alta frecuencia de creación/consulta y restricciones de integridad.
+**2. Orders:** Register orders with sale type, total price, date/time, status (paid or not), and relations with dishes and tables; with high creation and read frequency and data integrity constraints.
 
-**3. Mesas:** almacenar Mesas con nombre, estado y pedidos asociados, con alta frecuencia de actualización y acceso restringido para escritura a administradores.
+**3. Tables:** Store tables with name, status, and associated orders, with high update frequency and write access limited to administrators.
 
-**4. Ventas:** Generar Ventas a partir de pedidos completados y pagados, almacenando total, tipo de venta, fecha/hora y pedido asociado, con retención de al menos 1 año.
+**4. Sales:** Generate sales records from completed and paid orders, storing total, sale type, date/time and linked order, with data retention of at least 1 year.
 
-**5. Usuarios:** Gestionar Usuarios (nombre, rol del personal) con baja frecuencia de acceso, para asociar pedidos al personal que los registra, sin implicar uso por parte de clientes.
+**5. Users:**  Manage users (name, staff roles) with low access frequency, to associate orders with the registering staff. Not intended for customer use.
 
 
 ## 3.4. Constraints
-**1. Interfaz mouse-driven:** El sistema debe operar exclusivamente con el mouse, sin requerir el uso del teclado, para garantizar rapidez y simplicidad en entornos dinámicos del restaurante.
+**1. Mouse-driven interface:** Mouse-driven interface: The system must operate exclusively with the mouse, without requiring keyboard input, to ensure speed and simplicity in dynamic restaurant environments.
 
-**2. Conexión a internet:** El sistema requiere una conexión a internet estable para operar en su versión web, ya que depende de un servidor para procesar y almacenar datos.
+**2. Internet connection:** The system requires a stable internet connection to function in its web version, as it relies on a server for processing and storing data.
 
-**3. Tecnologías específicas:** El proyecto de desarrollará utilizando HTML5, CSS3, Bootstrap 5, JavaScript, jQuery, Node.js con Express, MySQL y XAMPP, limitando la elección de otras tecnologías o frameworks.
+**3. Specific technologies:** The project will be developed using HTML5, CSS3, Bootstrap 5, JavaScript, jQuery, Node.js with Express, MySQL, and XAMPP, limiting the use of other technologies or frameworks.
 
-**4. Presupuesto limitado:** Como proyecto académico para un restaurante familiar, no se pueden incurrir en costos adicionales por servicios externos (APIs, hosting premium, licencias de software). Por lo tanto, se deberá usar herramientas gratuitas para su desarrollo.
+**4. Limited budget:** As an academic project for a family restaurant, no additional costs from external services (APIs, premium hosting, software licenses) are allowed. Therefore, only free tools will be used.
 
-**5. Hardware básico:** El sistema debe funcionar en computadoras con especificaciones mínimas (pantalla, mouse, navegador moderno), sin depender de dispositivos móviles o hardware especializado.
+**5. Basic hardware:** The system must run on computers with minimal specifications (screen, mouse, modern browser), without relying on mobile devices or specialized hardware.
 
 # 4. Video
 
 # 5. Project Management
 
-1. El sistema debe permitir a los usuarios hacer registro de los productos.
-2. El sistema debe permitir registrar pedidos realizados en tienda, para recoger o domicilios.
-3. El sistema debe mostrar una lista de productos disponibles.
-4. El sistema debe mostrar un menú desplegable.
-5. El sistema debe mostrar las mesas disponibles en el local.
-6. El sistema debe permitir a los usuarios asignar un costo adicional para cuando la orden es para domicilio o recoger en tienda.
-7. El sistema debe guardar los pedidos conforme se vayan realizando
-8. El sistema debe permitir la toma de pedidos sin requerir el uso de teclado.
-9. El sistema debe llevar un conteo de platillos y extras vendidos.
-10. El sistema debe permitir filtrar las ventas según el sitio de consumo (local, recoger en tienda o domicilios).
+1. The system must allow users to register products.
+2. The system must allow registering in-store, pickup, or delivery orders.
+3. The system must show a list of available products.
+4. The system must display a dropdown menu.
+5. The system must show available tables.
+6. The system must allow users to assign an extra cost for pickup or delivery orders.
+7. The system must save orders as they are being placed.
+8. The system must allow taking orders without requiring keyboard input.
+9. The system must track the number of dishes and extras sold.
+10. The system must allow filtering sales by service type (dine-in, pickup, delivery).
