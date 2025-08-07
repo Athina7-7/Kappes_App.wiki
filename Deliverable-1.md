@@ -60,6 +60,18 @@ XAMPP o WAMP  – para probar el sistema localmente de forma rápida.
 19. El usuario debe poder filtrar los pedidos según su estatus de pago.
 20. El usuario debe poder ver 4 diferentes totales de ingreso según el sitio de consumo, un total general (todas las ventas), un total de ventas en el local, un total de ventas en domicilios y un total de ventas de recoger en tienda.
 
+## 3.2 Project Management
+
+1. El sistema debe permitir a los usuarios hacer registro de los productos.
+2. El sistema debe permitir registrar pedidos realizados en tienda, para recoger o domicilios.
+3. El sistema debe mostrar una lista de productos disponibles.
+4. El sistema debe mostrar un menú desplegable.
+5. El sistema debe mostrar las mesas disponibles en el local.
+6. El sistema debe permitir a los usuarios asignar un costo adicional para cuando la orden es para domicilio o recoger en tienda.
+7. El sistema debe guardar los pedidos conforme se vayan realizando
+8. El sistema debe permitir la toma de pedidos sin requerir el uso de teclado.
+9. El sistema debe llevar un conteo de platillos y extras vendidos.
+10. El sistema debe permitir filtrar las ventas según el sitio de consumo (local, recoger en tienda o domicilios).
 
 
 ## 3.3 Logical database requirements
