@@ -87,9 +87,9 @@ XAMPP o WAMP  – para probar el sistema localmente de forma rápida.
 
 **5. Hardware básico:** El sistema debe funcionar en computadoras con especificaciones mínimas (pantalla, mouse, navegador moderno), sin depender de dispositivos móviles o hardware especializado.
 
-## 4. Video
+# 4. Video
 
-## 5. Project Management
+# 5. Project Management
 
 1. El sistema debe permitir a los usuarios hacer registro de los productos.
 2. El sistema debe permitir registrar pedidos realizados en tienda, para recoger o domicilios.
