@@ -61,9 +61,13 @@ XAMPP o WAMP  – para probar el sistema localmente de forma rápida.
 
 ## 3.2 Project Management
 **Effectiveness:** Al menos el 90% de los usuarios debe poder registrar un pedido completo sin cometer errores en su primer intento.
+
 **Efficiency:** El tiempo promedio para tomar un pedido no debe exceder los 60 segundos en la interfaz.
+
 **Satisfaction:** Al menos el 90% de los usuarios debe calificar la experiencia de uso con una puntuación de 4 sobre 5 en una encuesta posterior a la interacción.
+
 **Learnability:** Nuevos usuarios deben ser capaces de utilizar las funciones básicas del sistema (registrar un pedido y consultar productos) con 5 minutos de inducción.
+
 **Error Recovery:** El sistema debe permitir a los usuarios corregir cualquier error en un pedido en menos de 5 pasos.
 
 ## 3.3 Logical database requirements
