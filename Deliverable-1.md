@@ -37,6 +37,8 @@ XAMPP o WAMP  – para probar el sistema localmente de forma rápida.
 
 # 3. Specific requirements
 
+##3.1 Functions
+
 ## 3.3 Logical database requirements
 
 **1. Platillos:** Almacenar datos de Platillos (nombre, precios por modalidad, categoría, disponibilidad) con alta frecuencia de consulta y baja frecuencia de modificación, accesibles únicamente para los meseros y los administradores (dueños del restaurante).
