@@ -39,8 +39,10 @@ XAMPP o WAMP  – para probar el sistema localmente de forma rápida.
 
 ## 3.1 Functions
 
-**1. El usuario debe poder cancelar un pedido
-**2. El usuario debe poder guardar los pedidos conforme se vayan realizando
+**1. El usuario debe poder cancelar un pedido.
+
+**2. El usuario debe poder guardar los pedidos conforme se vayan realizando.
+
 **3. El usuario debe poder registrarse e iniciar sesión
 **4. El usuario debe poder ver el total de las ventas del momento
 **5. El usuario debe poder ingresar productos extras cuando el cliente lo pida
