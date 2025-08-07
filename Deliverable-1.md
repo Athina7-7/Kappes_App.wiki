@@ -62,17 +62,6 @@ XAMPP o WAMP  – para probar el sistema localmente de forma rápida.
 
 ## 3.2 Project Management
 
-1. El sistema debe permitir a los usuarios hacer registro de los productos.
-2. El sistema debe permitir registrar pedidos realizados en tienda, para recoger o domicilios.
-3. El sistema debe mostrar una lista de productos disponibles.
-4. El sistema debe mostrar un menú desplegable.
-5. El sistema debe mostrar las mesas disponibles en el local.
-6. El sistema debe permitir a los usuarios asignar un costo adicional para cuando la orden es para domicilio o recoger en tienda.
-7. El sistema debe guardar los pedidos conforme se vayan realizando
-8. El sistema debe permitir la toma de pedidos sin requerir el uso de teclado.
-9. El sistema debe llevar un conteo de platillos y extras vendidos.
-10. El sistema debe permitir filtrar las ventas según el sitio de consumo (local, recoger en tienda o domicilios).
-
 
 ## 3.3 Logical database requirements
 
@@ -97,3 +86,18 @@ XAMPP o WAMP  – para probar el sistema localmente de forma rápida.
 **4. Presupuesto limitado:** Como proyecto académico para un restaurante familiar, no se pueden incurrir en costos adicionales por servicios externos (APIs, hosting premium, licencias de software). Por lo tanto, se deberá usar herramientas gratuitas para su desarrollo.
 
 **5. Hardware básico:** El sistema debe funcionar en computadoras con especificaciones mínimas (pantalla, mouse, navegador moderno), sin depender de dispositivos móviles o hardware especializado.
+
+## 4. Video
+
+## 5. Project Management
+
+1. El sistema debe permitir a los usuarios hacer registro de los productos.
+2. El sistema debe permitir registrar pedidos realizados en tienda, para recoger o domicilios.
+3. El sistema debe mostrar una lista de productos disponibles.
+4. El sistema debe mostrar un menú desplegable.
+5. El sistema debe mostrar las mesas disponibles en el local.
+6. El sistema debe permitir a los usuarios asignar un costo adicional para cuando la orden es para domicilio o recoger en tienda.
+7. El sistema debe guardar los pedidos conforme se vayan realizando
+8. El sistema debe permitir la toma de pedidos sin requerir el uso de teclado.
+9. El sistema debe llevar un conteo de platillos y extras vendidos.
+10. El sistema debe permitir filtrar las ventas según el sitio de consumo (local, recoger en tienda o domicilios).
