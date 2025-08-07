@@ -39,28 +39,26 @@ XAMPP o WAMP  – para probar el sistema localmente de forma rápida.
 
 ## 3.1 Functions
 
-**1. El usuario debe poder cancelar un pedido.
-
-**2. El usuario debe poder guardar los pedidos conforme se vayan realizando.
-
-**3. El usuario debe poder registrarse e iniciar sesión
-**4. El usuario debe poder ver el total de las ventas del momento
-**5. El usuario debe poder ingresar productos extras cuando el cliente lo pida
-**6. El usuario debe poder ver el total de platillos vendidos hasta el momento
-**7. El usuario debe poder ingresar los pedidos con el uso del ratón.
-**8. El usuario debe poder registrar los productos.
-**9. El usuario debe poder registrar pedidos realizados en tienda, para recoger o domicilios.
-**10. El usuario debe poder ver una lista con los productos disponibles.
-**11. El usuario debe poder ver un menú desplegable.
-**12. El usuario debe poder ver las mesas que hay disponibles en el local.
-**13. El usuario debe poder registrar un costo adicional para cuando la orden es para domicilio o recoger en tienda.
-**14. El usuario debe poder tomar los pedidos sin requerir el uso de teclado.
-**15. El usuario debe poder ver el conteo de platillos y extras vendidos.
-**16. El usuario debe poder filtrar las ventas según el sitio de consumo (local, recoger en tienda o domicilios).
-**17. El usuario debe poder asignar roles administrativos, o de personal, en el registro del usuario
-**18. El usuario debe poder editar un pedido en curso.
-**19. El usuario debe poder filtrar los pedidos según su estatus de pago.
-**20. El usuario debe poder ver 4 diferentes totales de ingreso según el sitio de consumo, un total general (todas las ventas), un total de ventas en el local, un total de ventas en domicilios y un total de ventas de recoger en tienda.
+1. El usuario debe poder cancelar un pedido.
+2. El usuario debe poder guardar los pedidos conforme se vayan realizando.
+3. El usuario debe poder registrarse e iniciar sesión
+4. El usuario debe poder ver el total de las ventas del momento
+5. El usuario debe poder ingresar productos extras cuando el cliente lo pida
+6. El usuario debe poder ver el total de platillos vendidos hasta el momento
+7. El usuario debe poder ingresar los pedidos con el uso del ratón.
+8. El usuario debe poder registrar los productos.
+9. El usuario debe poder registrar pedidos realizados en tienda, para recoger o domicilios.
+10. El usuario debe poder ver una lista con los productos disponibles.
+11. El usuario debe poder ver un menú desplegable.
+12. El usuario debe poder ver las mesas que hay disponibles en el local.
+13. El usuario debe poder registrar un costo adicional para cuando la orden es para domicilio o recoger en tienda.
+14. El usuario debe poder tomar los pedidos sin requerir el uso de teclado.
+15. El usuario debe poder ver el conteo de platillos y extras vendidos.
+16. El usuario debe poder filtrar las ventas según el sitio de consumo (local, recoger en tienda o domicilios).
+17. El usuario debe poder asignar roles administrativos, o de personal, en el registro del usuario
+18. El usuario debe poder editar un pedido en curso.
+19. El usuario debe poder filtrar los pedidos según su estatus de pago.
+20. El usuario debe poder ver 4 diferentes totales de ingreso según el sitio de consumo, un total general (todas las ventas), un total de ventas en el local, un total de ventas en domicilios y un total de ventas de recoger en tienda.
 
 
 
