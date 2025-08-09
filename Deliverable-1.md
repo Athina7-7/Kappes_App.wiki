@@ -89,6 +89,7 @@ XAMPP o WAMP  – for quick local testing of the system.
 **5. Basic hardware:** The system must run on computers with minimal specifications (screen, mouse, modern browser), without relying on mobile devices or specialized hardware.
 
 # 4. Video
+https://youtu.be/J3LYYEswEEw  
 
 # 5. Project Management
 
@@ -101,4 +102,6 @@ XAMPP o WAMP  – for quick local testing of the system.
 7. The system must save orders as they are being placed.
 8. The system must allow taking orders without requiring keyboard input.
 9. The system must track the number of dishes and extras sold.
-10. The system must allow filtering sales by service type (dine-in, pickup, delivery).
+10. The system must allow filtering sales by service type (dine-in, pickup, delivery).  
+
+Audios de reuniones previas:  
