@@ -1,0 +1,3 @@
+| Capture Layer | Storage Layer | Analysis & Processing Layer | Visualization Layer | Deployment |
+|---|---|---|---|---|
+| **Template**<br>Orders Form<br>Register Form (Prices, Users, Products, Categories)<br>Log In | **Models**<br>Order<br>Product<br>Price<br>Users<br>Category (of products)<br><br>**Database**<br>Orders<br>Products Table<br>Inventory<br>Prices<br>Users (Log In)<br>Categories Product | **Views**<br>Statistics<br>Reports Generator<br>Sales<br>Filtering by service Type | **Template**<br>Tables<br>Menu<br>Sales<br>Orders<br>Interactive buttons | MySQL/PostgreSQL<br>Web Server<br>Windows<br>[Node.js](https://nodejs.org)/PHP<br>Git<br>XAMPP/WAMP<br>Possible use of an API* |
