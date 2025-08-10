@@ -105,3 +105,4 @@ https://youtu.be/J3LYYEswEEw
 10. The system must allow filtering sales by service type (dine-in, pickup, delivery).  
 
 Audios de reuniones previas:  
+https://youtu.be/0vQUOFmzLCA
