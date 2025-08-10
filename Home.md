@@ -1,13 +1,9 @@
-Este proyecto consiste en una página web diseñada para un restaurante, enfocada en el conteo y gestión de los platillos vendidos durante el día. El sistema permite registrar ventas en tres modalidades: en mesa, para recoger y a domicilio.
+This project consists of a website designed for a restaurant, focused on counting and managing the dishes sold throughout the day.  
+The system allows sales to be recorded in three ways: table service, pickup, and delivery.
 
-La interfaz está optimizada para usarse únicamente con el mouse, agilizando el proceso y evitando el uso del teclado. Incluye:
-
-Gestión de mesas mediante ilustraciones arrastrables que simulan la distribución del local.
-
-Menú desplegable de productos, donde el usuario puede seleccionar el tipo de venta y los platillos de forma visual e intuitiva.
-
-Precios diferenciados según la modalidad de venta.
-
-Proceso de venta rápido y secuencial, igual de simple para las tres modalidades.
-
-El objetivo es ofrecer una experiencia eficiente, visual y sin complicaciones.
+The interface is optimized for mouse-only use, streamlining the process and eliminating the need for a keyboard. It includes:
+* Table management using draggable illustrations that simulate the restaurant's layout.  
+* A drop-down menu of products, where the user can select the type of sale and the dishes in a visual and intuitive way.  
+* Differentiated prices based on the sales method.  
+* A fast and sequential sales process is equally simple for all three methods.  
+* The goal is to offer an efficient, visual, and hassle-free experience.  
