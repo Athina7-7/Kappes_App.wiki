@@ -1,5 +1,3 @@
-# Elevator Pitch
-
 ***Have you ever gone to a restaurant and it takes forever for your order to be taken?***  
 It just happened to me more times than I'd like, and that's why today I'm introducing to you the ***Kappe's App*** project, created by me, Nathalia Cardoza, and my team: Mariamny Ramirez and Athina Cappelletti, students of ****EAFIT University****.
 
