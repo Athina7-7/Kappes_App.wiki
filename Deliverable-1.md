@@ -36,26 +36,42 @@ XAMPP o WAMP  – for quick local testing of the system.
 # 3. Specific requirements
 
 ## 3.1 Functions
-1. The user must be able to cancel an order.
-2. The user must be able to save orders as they are being taken.
-3. The user must be able to register and log in.
-4. The user must be able to see the current total sales.
-5. The user must be able to add extra products upon customer request.
-6. The user must be able to view the current number of dishes sold.
-7. The user must be able to enter orders using only the mouse.
-8. The user must be able to register products.
-9. The user must be able to register orders made in-store, for pickup, or for delivery.
-10. The user must be able to see a list of available products.
-11. The user must be able to view a dropdown menu.
-12. The user must be able to see the available tables in the restaurant.
-13. The user must be able to register an additional charge for takeaway or delivery orders.
-14. The user must be able to take orders without using a keyboard.
-15. The user must be able to see the count of dishes and extras sold.
-16. The user must be able to filter sales by consumption type (dine-in, pickup, or delivery).
-17. The user must be able to assign user roles (admin or staff) during user registration.
-18. The user must be able to edit an ongoing order.
-19. The user must be able to filter orders by payment status.
-20. The user must be able to view four different revenue totals: a general total (all sales), dine-in total, delivery total, and pickup total.
+
+1.	Como administrador, quiero crear mesas para poder gestionarlas y visualizarlas en el sistema.
+
+2.	Como administrador, quiero registrar productos/platillos para facilitar la asignación de pedidos.
+
+3.	Como usuario, quiero crear órdenes para una mesa específica con el fin de gestionar correctamente los pedidos.
+
+4.	Como usuario, quiero generar órdenes para cualquier tipo de venta para no limitarme a un solo canal.
+
+5.	Como administrador, quiero que “domicilio” esté configurado como un tipo de venta predeterminado para optimizar el flujo inicial del sistema.
+
+6.	Como administrador, quiero poder crear otros tipos de venta para adaptarme a las necesidades del negocio.
+
+7.	Como usuario, quiero crear órdenes seleccionando tipo de venta, productos/platillos y adicionales mediante desplegables para agilizar el proceso y ahorrar tiempo.
+
+8.	Como administrador, quiero contar con un menú principal que muestre las funciones más importantes para mejorar la gestión de ventas.
+
+9.	Como administrador, quiero tener un espacio para visualizar todos los productos registrados con el fin de llevar un control de inventario.
+
+10.	Como administrador, quiero ver el costo de cada producto dentro del inventario para controlar los márgenes de ganancia.
+
+11.	Como administrador, quiero visualizar todos los tipos de venta registrados para conocer los ingresos generados por cada uno.
+
+12.	Como administrador, quiero ver un reporte de todas las ventas del día, clasificadas por tipo de venta y en general, para conocer las ganancias totales.
+
+13.	Como administrador, quiero modificar y eliminar productos, tipos de ventas y órdenes para mantener la información actualizada.
+
+14.	Como administrador, quiero poder eliminar mesas cuando sea necesario realizar cambios en el negocio.
+
+15.	Como administrador, quiero establecer precios, descripciones y zonas disponibles para el tipo de venta “domicilio” con el fin de organizar mejor la logística.
+
+16.	Como administrador, quiero decidir al crear un tipo de venta si tendrá un incremento sobre el precio total o si será el precio fijo de la compra, para manejar diferentes estrategias de cobro.
+
+17.	Como administrador, quiero gestionar dos tipos de usuario (administrador y común), donde el administrador tenga acceso completo al sistema y el usuario común solo pueda crear órdenes.
+
+18.	 Como administrador, quiero que el sistema maneje una base de datos para almacenar toda la información (mesas, productos, tipos de venta, órdenes y usuarios) con el fin de poder consultarla, modificarla y mantener la información disponible en todo momento.
 
 ## 3.2 Usability Requirements
 * **Effectiveness:** At least 90% of users must be able to complete an order without errors on their first attempt.  
