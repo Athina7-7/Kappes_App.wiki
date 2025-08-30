@@ -109,16 +109,23 @@ https://youtu.be/J3LYYEswEEw
 
 # 5. Project Management
 
-1. The system must allow users to register products.
-2. The system must allow registering in-store, pickup, or delivery orders.
-3. The system must show a list of available products.
-4. The system must display a dropdown menu.
-5. The system must show available tables.
-6. The system must allow users to assign an extra cost for pickup or delivery orders.
-7. The system must save orders as they are being placed.
-8. The system must allow taking orders without requiring keyboard input.
-9. The system must track the number of dishes and extras sold.
-10. The system must allow filtering sales by service type (dine-in, pickup, delivery).  
+El sistema debe permitir a los usuarios registrar productos.
+
+El sistema debe mostrar una lista de productos disponibles.
+
+El sistema debe mostrar un menú desplegable para la selección de productos y opciones.
+
+El sistema debe mostrar las mesas disponibles en tiempo real para pedidos en tienda.
+
+El sistema debe permitir a los usuarios asignar un costo extra para pedidos de recogida o entrega a domicilio (depende el tipo de venta que cree).
+
+El sistema debe guardar los pedidos automáticamente a medida que se realizan.
+
+El sistema debe permitir filtrar las ventas por tipo de servicio (en el local, recogida, entrega a domicilio (depende el tipo de venta que cree)).
+
+El sistema debe permitir asignar zonas de domicilio para los pedidos a entregar.
+
+El sistema debe permitir relacionar cada zona de domicilio con un tipo de venta, para el cálculo del pedido.
 
 Audios de reuniones previas:  
 https://youtu.be/0vQUOFmzLCA
