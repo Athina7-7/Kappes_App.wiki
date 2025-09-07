@@ -6,7 +6,7 @@
 
 
 ## 1.3. Data Model
-
+<img width="508" height="258" alt="Screenshot 2025-09-06 at 11 45 48 PM" src="https://github.com/user-attachments/assets/ea7b707b-5c6a-4941-b1a7-ce0fee8e9176" />
 
 # 2. Mockups
 <img width="511" height="287" alt="Screenshot 2025-09-06 at 11 29 18 PM" src="https://github.com/user-attachments/assets/3d72b5b5-69cc-4d7c-bfc5-02e98d8ad2b4" />
