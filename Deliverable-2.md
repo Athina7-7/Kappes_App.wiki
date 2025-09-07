@@ -9,19 +9,19 @@
 
 
 # 2. Mockups
-<img width="1023" height="574" alt="Screenshot 2025-09-06 at 11 29 18 PM" src="https://github.com/user-attachments/assets/3d72b5b5-69cc-4d7c-bfc5-02e98d8ad2b4" />
-<img width="1019" height="576" alt="Screenshot 2025-09-06 at 11 29 30 PM" src="https://github.com/user-attachments/assets/ee9a1838-581f-4ccb-aa8f-beb09fb7f936" />
-<img width="1021" height="573" alt="Screenshot 2025-09-06 at 11 29 45 PM" src="https://github.com/user-attachments/assets/4d2a5976-d385-47fa-9283-69263aa438c4" />
-<img width="1022" height="574" alt="Screenshot 2025-09-06 at 11 29 54 PM" src="https://github.com/user-attachments/assets/cc79bf9e-924c-4584-b369-c9a403d1bf2f" />
-<img width="1020" height="572" alt="Screenshot 2025-09-06 at 11 30 10 PM" src="https://github.com/user-attachments/assets/b8d1ddc1-c151-4c3a-958f-7b72f3967b11" />
-<img width="1021" height="571" alt="Screenshot 2025-09-06 at 11 30 21 PM" src="https://github.com/user-attachments/assets/7dea1c03-8dbe-4acd-a797-aa1d5bf81b0a" />
-<img width="1021" height="575" alt="Screenshot 2025-09-06 at 11 30 33 PM" src="https://github.com/user-attachments/assets/c27edb77-780e-44d2-9c48-e257ddff3b4f" />
-<img width="1021" height="573" alt="Screenshot 2025-09-06 at 11 30 42 PM" src="https://github.com/user-attachments/assets/df7cbaf0-322d-4832-b178-65b2961d1f13" />
-<img width="1020" height="574" alt="Screenshot 2025-09-06 at 11 30 51 PM" src="https://github.com/user-attachments/assets/d535cc93-19df-499d-9fe4-b1242947f0a4" />
-<img width="1019" height="573" alt="Screenshot 2025-09-06 at 11 31 01 PM" src="https://github.com/user-attachments/assets/746634a2-bae4-40d2-9bfa-741106f2b974" />
-<img width="1021" height="574" alt="Screenshot 2025-09-06 at 11 31 09 PM" src="https://github.com/user-attachments/assets/a3fc1a33-d73d-44bb-a455-41eb7cd56a73" />
-<img width="1019" height="572" alt="Screenshot 2025-09-06 at 11 31 28 PM" src="https://github.com/user-attachments/assets/9cc3688a-241a-43fb-8d12-182d464ee53a" />
-<img width="1022" height="566" alt="Screenshot 2025-09-06 at 11 31 38 PM" src="https://github.com/user-attachments/assets/05442d0e-0380-471e-88e8-2712037128b3" />
+<img width="511" height="287" alt="Screenshot 2025-09-06 at 11 29 18 PM" src="https://github.com/user-attachments/assets/3d72b5b5-69cc-4d7c-bfc5-02e98d8ad2b4" />
+<img width="511" height="287" alt="Screenshot 2025-09-06 at 11 29 30 PM" src="https://github.com/user-attachments/assets/ee9a1838-581f-4ccb-aa8f-beb09fb7f936" />
+<img width="511" height="287" alt="Screenshot 2025-09-06 at 11 29 45 PM" src="https://github.com/user-attachments/assets/4d2a5976-d385-47fa-9283-69263aa438c4" />
+<img width="511" height="287" alt="Screenshot 2025-09-06 at 11 29 54 PM" src="https://github.com/user-attachments/assets/cc79bf9e-924c-4584-b369-c9a403d1bf2f" />
+<img width="511" height="287" alt="Screenshot 2025-09-06 at 11 30 10 PM" src="https://github.com/user-attachments/assets/b8d1ddc1-c151-4c3a-958f-7b72f3967b11" />
+<img width="511" height="287" alt="Screenshot 2025-09-06 at 11 30 21 PM" src="https://github.com/user-attachments/assets/7dea1c03-8dbe-4acd-a797-aa1d5bf81b0a" />
+<img width="511" height="287" alt="Screenshot 2025-09-06 at 11 30 33 PM" src="https://github.com/user-attachments/assets/c27edb77-780e-44d2-9c48-e257ddff3b4f" />
+<img width="511" height="287" alt="Screenshot 2025-09-06 at 11 30 42 PM" src="https://github.com/user-attachments/assets/df7cbaf0-322d-4832-b178-65b2961d1f13" />
+<img width="511" height="287" alt="Screenshot 2025-09-06 at 11 30 51 PM" src="https://github.com/user-attachments/assets/d535cc93-19df-499d-9fe4-b1242947f0a4" />
+<img width="511" height="287" alt="Screenshot 2025-09-06 at 11 31 01 PM" src="https://github.com/user-attachments/assets/746634a2-bae4-40d2-9bfa-741106f2b974" />
+<img width="511" height="287" alt="Screenshot 2025-09-06 at 11 31 09 PM" src="https://github.com/user-attachments/assets/a3fc1a33-d73d-44bb-a455-41eb7cd56a73" />
+<img width="511" height="287" alt="Screenshot 2025-09-06 at 11 31 28 PM" src="https://github.com/user-attachments/assets/9cc3688a-241a-43fb-8d12-182d464ee53a" />
+<img width="511" height="287" alt="Screenshot 2025-09-06 at 11 31 38 PM" src="https://github.com/user-attachments/assets/05442d0e-0380-471e-88e8-2712037128b3" />
 
 # 3. Repository
 
