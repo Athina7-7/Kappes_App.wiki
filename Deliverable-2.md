@@ -4,7 +4,7 @@
 
 
 ## 1.2. Component Diagram 
-
+<img width="1121" height="342" alt="Screenshot 2025-09-07 at 10 58 23 PM" src="https://github.com/user-attachments/assets/d4fdf39e-81f4-4cc6-bfe3-678419b8f610" />
 
 ## 1.3. Data Model
 <img width="508" height="258" alt="Screenshot 2025-09-06 at 11 45 48 PM" src="https://github.com/user-attachments/assets/ea7b707b-5c6a-4941-b1a7-ce0fee8e9176" />
@@ -28,7 +28,7 @@
 Creado y disponible para la visualización ubicándose dentro del proyecto. 💯 
 
 # 4. Video
-
+https://youtu.be/mmlesluZc3E
 
 # 5. Project Management
 
