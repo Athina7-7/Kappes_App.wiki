@@ -9,8 +9,7 @@ blbalbala
 blbalablabal
 
 # 2. Imagen corporativa
-balbala
-
+[Logo de Kappe's App](https://eafit-my.sharepoint.com/:i:/g/personal/aacappellg_eafit_edu_co/EQWcXi48LTxOqlU6oprI-EgBhVbxcGT46Vm0xY-fLfI2qA?e=0Hzr8X)
 # 3. Repositorio
 balbalbala
 
