@@ -3,7 +3,8 @@
 blablabla
 
 ## 1.2. Diagrama de componentes  
-blbalbala
+blbalb
+![Diagrama de Despliegue - KappesApp](https://raw.githubusercontent.com/tuUsuario/Kappes_App/main/docs/Diagrama_Despliegue_KappesApp.jpeg)
 
 ## 1.3. Modelo de datos 
 blbalablabal
