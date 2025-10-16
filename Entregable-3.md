@@ -19,6 +19,8 @@ Además, se eliminó la tabla Detalle_Venta, ya que se identificó como redundan
 El resultado es un modelo más limpio y funcional, donde Tipo_Venta actúa como puente entre las órdenes y sus contextos (mesa o zona de domicilio), facilitando la trazabilidad y la gestión eficiente de cada transacción.
 
 # 2. Imagen corporativa
+
+![Logo de Kappe's App](https://eafit-my.sharepoint.com/:i:/g/personal/aacappellg_eafit_edu_co/EQWcXi48LTxOqlU6oprI-EgBhVbxcGT46Vm0xY-fLfI2qA?e=0Hzr8X)
 [Logo de Kappe's App](https://eafit-my.sharepoint.com/:i:/g/personal/aacappellg_eafit_edu_co/EQWcXi48LTxOqlU6oprI-EgBhVbxcGT46Vm0xY-fLfI2qA?e=0Hzr8X)
 <br>
 [Paleta de colores](https://eafit-my.sharepoint.com/:i:/g/personal/aacappellg_eafit_edu_co/ES4IP76_dCpEva-hWpkiufAB4QGJOPuUnnc5To5dyhrnJQ?e=5Aky2C)
