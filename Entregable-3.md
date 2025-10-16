@@ -1,6 +1,7 @@
 # 1. Arquitectura y datos
 ## 1.1. Diagrama de implementación
-blablabla
+Para el entregable 3, actualizamos un poco el diagrama de despliegue. Se eliminó el "tipoVenta", ya que se va a usar solamente **mesas** y **zonaDomicilio**.
+Por otra parte, también se usa un poco de JavaScript, para que la página sea más dinámica e intercativa
 ![Diagrama de Despliegue - KappesApp - Act](https://github.com/user-attachments/assets/539bc62a-88ab-449d-97b8-1238dc0c074e)
 
 
