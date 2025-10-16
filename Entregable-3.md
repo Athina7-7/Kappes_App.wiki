@@ -9,12 +9,21 @@ blbalb
 
 
 ## 1.3. Modelo de datos 
-blbalablabal
+[Diagrama](https://eafit-my.sharepoint.com/:i:/g/personal/aacappellg_eafit_edu_co/EWF3jcVglHpHg9l66V9nWIEB9GNQRlqm6bSF_p1y34HhBA?e=xnoGdN)
+
+Cambios realizados:
+Durante el rediseño del esquema, se realizaron ajustes importantes en torno a la entidad Tipo_Venta. Inicialmente, se contemplaba que el usuario pudiera definir libremente distintos tipos de venta. Sin embargo, se optó por restringir esta opción a dos modalidades predeterminadas: venta en mesa (local) y venta a domicilio. Esta decisión busca simplificar la lógica del sistema y garantizar coherencia en el flujo de datos.
+
+Además, se eliminó la tabla Detalle_Venta, ya que se identificó como redundante y no esencial para la implementación actual. En su lugar, se consolidó la relación entre órdenes y productos mediante una tabla intermedia más directa.
+
+El resultado es un modelo más limpio y funcional, donde Tipo_Venta actúa como puente entre las órdenes y sus contextos (mesa o zona de domicilio), facilitando la trazabilidad y la gestión eficiente de cada transacción.
 
 # 2. Imagen corporativa
 [Logo de Kappe's App](https://eafit-my.sharepoint.com/:i:/g/personal/aacappellg_eafit_edu_co/EQWcXi48LTxOqlU6oprI-EgBhVbxcGT46Vm0xY-fLfI2qA?e=0Hzr8X)
 <br>
 [Paleta de colores](https://eafit-my.sharepoint.com/:i:/g/personal/aacappellg_eafit_edu_co/ES4IP76_dCpEva-hWpkiufAB4QGJOPuUnnc5To5dyhrnJQ?e=5Aky2C)
+
+**Eslogan**: _Haga que su negocio trabaje con usted, no contra usted._
 
 
 # 3. Repositorio
