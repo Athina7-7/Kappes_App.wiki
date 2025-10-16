@@ -1,7 +1,7 @@
 # 1. Arquitectura y datos
 ## 1.1. Diagrama de implementación
 blablabla
-![Diagrama de Despliegue – KappesApp](https://raw.githubusercontent.com/MariamnyRamirez/Kappes_App/main/docs/Diagrama_Despliegue_KappesApp.jpeg)
+![Diagrama de Despliegue - KappesApp - Act](https://github.com/user-attachments/assets/539bc62a-88ab-449d-97b8-1238dc0c074e)
 
 
 ## 1.2. Diagrama de componentes  
