@@ -27,7 +27,8 @@ El resultado es un modelo más limpio y funcional, donde Tipo_Venta actúa como 
 
 
 # 3. Repositorio
-balbalbala
+[URL repositorio](https://github.com/Athina7-7/Kappes_App.git)
+
 
 # 4. Vídeo
 
