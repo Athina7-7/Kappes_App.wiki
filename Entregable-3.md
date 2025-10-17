@@ -77,7 +77,11 @@ Por los momentos se tiene una idea clara de cómo continuar con el trabajo. Lo e
 
 
 **Qué debemos dejar de hacer?**
+Por los momentos no se ha notado una acción o hábito negativo que ha perjudicado el avance del proyecto. Se considera que se ha trabajado muy bien, y se ha podido desarrollar las tareas y cumplir con los objetivos planteados.
 
 
 # 6. Revisión del sprint
-Hecha en clase.
+Con base a la reunión que se tuvo con el profesor el día **15/10/2025**, se le puso enseñar al docente lo que se llevaba del proyecto y las actualizaciones que se habían realizado. El profe dijo que el trabajo iba por muy buen camino y que se veía bastante bien. 
+Y también, con base a su experiencia, pudo hacer varias recomendaciones para el mejoramiento del trabajo, entre los cuales se encuentra el reajuste del conteo de órdenes cada vez que se va creando una nueva y el estado de cada orden, ya sea de domicilio o del local. Esta última parte se refiere a colocar si la orden está pendiente o si ya se pagó.
+
+Estos ajustes se implementarán para la siguiente entrega, y también se le agradece mucho al profesor por hacer esta retroalimentación del proyecto, para así seguir mejorando cada día y poder entrega una solución mucho más efectiva.
