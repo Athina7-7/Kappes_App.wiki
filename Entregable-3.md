@@ -62,7 +62,7 @@ Para ese entonces se concluyó que se iba a empezar a desarrollar la lógica par
 
 
 **15/10/2025:**
-Para esta semana, ya se tenía la mayor parte del trabajo acordado previamente, la sección de pedidos contenía las funcionalidades que se habían acordado, de pronto habían algunos puntos a mejorar, pero era más que todo por estilo, para hacerlo más completo; de resto, se cumplía bien con los requisitos establecidos. Por parte de Zonas Domicilio, también se tenía un buen adelanto para ello, solo que para este sprint, por cuestiones de tiempo, no se pudo combinar para los pedidos, pero esa será una tarea para la siguiente entrega.
+Para esta semana, ya se tenía la mayor parte del trabajo acordado previamente, la sección de pedidos contenía las funcionalidades que se habían acordado, de pronto habían algunos puntos a mejorar, pero era más que todo por estilo, para hacerlo más completo, pero de resto, se cumplía bien con los requisitos establecidos. Por parte de Zonas Domicilio, también se tenía un buen adelanto para ello, solo que para este sprint, por cuestiones de tiempo, no se pudo combinar para los pedidos, pero esa será una tarea para la siguiente entrega.
 
 
 
