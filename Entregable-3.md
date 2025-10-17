@@ -40,11 +40,15 @@ balbalbal
 
 # 5. Gestión de proyectos
 ## 5 .1. Atraso
-balbalabla
+A lo largo del desarrollo del proyecto, el equipo se vio un poco atrasado, ya que fue muy necesario hacer una reestructuración de la lógica y la gestión del proyecto, es decir, se tuvo que añadir nuevos elementos visuales y funcionales, para hacer que Kappes App pueda funcionar de la mejor manera posible. Con base a las nuevas ideas y a la sugerencias del profesor, se puso tener una versión más formal para el trabajo. Ya de ahí, se pudo desarrollar lo que hacía falta.
 
 ## 5.2. Reuniones semanales
 
-balablab
+**17/09/2025:**
+En esta reunión, se detalló las funciones que ya se tenían, verificar cuáles estaban bien, y cuáles se les puede mejorar un poco. Concluimos que, por la parte de las mesas, se tenía que modificar. También se estuvieron discutiendo cómo se iba a estructurar el tema de las órdenes, ya que esta parte es muy esencial, entonces era necesario discutirlo bien para saber cómo desarrollarlo y organizarlo.
+
+**24/09/2025:**
+En esta semana, se tuvo un poco más de adelanto, se pudo arreglar algunas cosas que hacían falta por parte de las mesas. No se tuvo mucho por los momentos, solo fue eso
 
 ## 5.3. Retrospectiva
 
