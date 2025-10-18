@@ -1,87 +1,72 @@
-# 1. Arquitectura y datos
-## 1.1. Diagrama de implementación
-Para el entregable 3, actualizamos un poco el diagrama de despliegue. Se eliminó el "tipoVenta", ya que se va a usar solamente **mesas** y **zonaDomicilio**.
-Por otra parte, también se usa un poco de JavaScript, para que la página sea más dinámica e intercativa
+# 1. Architecture and Data
+## 1.1. Deployment Diagram
+For the Deliverable 3, we slightly updated the deployment diagram. The "SalesType" was removed, as only **tables** and **homezone** will be used.
+A bit of JavaScript is also used to make the page more dynamic and interactive.
 ![Diagrama de Despliegue - KappesApp - Act](https://github.com/user-attachments/assets/539bc62a-88ab-449d-97b8-1238dc0c074e)
 
-## 1.2. Diagrama de componentes  
-blbalb
+## 1.2. Component Diagram
+<img width="1468" height="350" alt="Diagramacomponentes2" src="https://github.com/user-attachments/assets/2d258f7d-2a8a-478f-a63e-a009c54ee1c1" />
 
 
-## 1.3. Modelo de datos 
+## 1.3. Data Model
 [Diagrama](https://eafit-my.sharepoint.com/:i:/g/personal/aacappellg_eafit_edu_co/EWF3jcVglHpHg9l66V9nWIEB9GNQRlqm6bSF_p1y34HhBA?e=xnoGdN)
 
 <img width="1760" height="728" alt="Rediseño de BD - Proyecto Integrador 1" src="https://github.com/user-attachments/assets/4916a3d6-192e-4122-821a-d9addb3b8d3d" />
 
 
-## Cambios realizados<br>
-Durante el rediseño del esquema, se realizaron ajustes importantes en torno a la entidad Tipo_Venta. Inicialmente, se contemplaba que el usuario pudiera definir libremente distintos tipos de venta. Sin embargo, se optó por restringir esta opción a dos modalidades predeterminadas: venta en mesa (local) y venta a domicilio. Esta decisión busca simplificar la lógica del sistema y garantizar coherencia en el flujo de datos.
+## Changes Made<br>
+During the schema redesign, important adjustments were made to the SaleType entity. Initially, it was planned that the user could freely define different sale types. However, this option was restricted to two default options: table sales (local) and delivery. This decision aims to simplify the system logic and ensure consistency in the data flow.
 
-Además, se eliminó la tabla Detalle_Venta, ya que se identificó como redundante y no esencial para la implementación actual. En su lugar, se consolidó la relación entre órdenes y productos mediante una tabla intermedia más directa.
+Additionally, the Detalle_Venta table was eliminated, as it was identified as redundant and non-essential for the current implementation. Instead, the relationship between orders and products was consolidated through a more direct intermediate table.
 
-El resultado es un modelo más limpio y funcional, donde Tipo_Venta actúa como puente entre las órdenes y sus contextos (mesa o zona de domicilio), facilitando la trazabilidad y la gestión eficiente de cada transacción.
+The result is a cleaner and more functional model, where Tipo_Venta acts as a bridge between orders and their contexts (table or delivery area), facilitating traceability and efficient management of each transaction.
 
-# 2. Imagen corporativa
-<img width="200" height="200" alt="logo_kappesApp_sinfondo" src="https://github.com/user-attachments/assets/04fc09e2-d647-4349-88dc-18a42cf26b39" />
+# 2. Corporate Image
+**Slogan**: _Make your business work with you, not against you._
 
-<br>
-<img width="350" height="350" alt="paleta de colores" src="https://github.com/user-attachments/assets/01f68fbd-8617-4445-abcb-d385199e14c3" />
-
-**Eslogan**: _Haga que su negocio trabaje con usted, no contra usted._
-
-
-# 3. Repositorio
+# 3. Repository
 [URL repositorio](https://github.com/Athina7-7/Kappes_App.git)
 
 
-# 4. Vídeo
+# 4. Video
+https://youtu.be/jqzYcWXScCU
 
-balbalbal
+# 5. Project Management
+## 5.1. Delayed
+Throughout the project's development, the team fell behind slightly, as it was necessary to restructure the project's logic and management. This meant adding new visual and functional elements to make the Kappe's App work as smoothly as possible. Based on the new ideas and the professor's suggestions, a more formal version of the project was created. From there, the necessary developments were made.
 
-# 5. Gestión de proyectos
-## 5 .1. Atraso
-A lo largo del desarrollo del proyecto, el equipo se vio un poco atrasado, ya que fue muy necesario hacer una reestructuración de la lógica y la gestión del proyecto, es decir, se tuvo que añadir nuevos elementos visuales y funcionales, para hacer que Kappes App pueda funcionar de la mejor manera posible. Con base a las nuevas ideas y a la sugerencias del profesor, se puso tener una versión más formal para el trabajo. Ya de ahí, se pudo desarrollar lo que hacía falta.
+## 5.2. Weekly meetings
 
-## 5.2. Reuniones semanales
-
-**17/09/2025:**
-En esta reunión, se detalló las funciones que ya se tenían, verificar cuáles estaban bien, y cuáles se les puede mejorar un poco. Concluimos que, por la parte de las mesas, se tenía que modificar. También se estuvieron discutiendo cómo se iba a estructurar el tema de las órdenes, ya que esta parte es muy esencial, entonces era necesario discutirlo bien para saber cómo desarrollarlo y organizarlo.
-No se presentaron dificultades, ya que solamente fue definición de lo que se tenía que desarrollar.
-
+**09/17/2025:**
+In this meeting, we detailed the existing functions, checking which ones were working, and which ones could be slightly improved. We concluded that, on the tables side, things needed to be modified. We also discussed how the ordering process would be structured, as this aspect is very essential, so it was necessary to discuss it thoroughly to know how to develop and organize it.
+No difficulties arose, as it was only a definition of what needed to be developed.
 
 **24/09/2025:**
-En esta semana, se tuvo un poco más de adelanto, se pudo arreglar algunas cosas que hacían falta por parte de las mesas. No se tuvo mucho por los momentos, solo fue eso. Por parte de las dificultades, no se tuvo ninguna. 
-Por otra parte, también se pudo concluir que se va a eliminar el tipoVenta que antes se tenía planeado, ya que la función que ejecutaba no era muy eficiente a la hora de llevarlo a la práctica. En cambio, se consideró que era mejor reemplazar en dos "opciones", el cual serían: Mesas y Domicilio.
-Mesa: Para referirse al local
-Domicilio: Como su palabra lo indica, es por si el cliente pide un domicilio. Aunque también aplicará por si una persona pide un platillo y lo va a recoger directamente al local para llevárselo o comer ahí mismo
+This week, we made a little more progress, and we were able to fix some things that were needed on the tables side. We didn't have much at the moment, that was all. As for the difficulties, there were none.
+On the other hand, it was also concluded that the previously planned "Sale" type will be eliminated, as the function it performed wasn't very efficient when it came to implementation. Instead, it was considered better to replace it with two "options," which would be: "Tables" and "Delivery."
+"Table": To refer to the location.
+"Delivery": As the word implies, this is for if the customer requests a delivery. Although it also applies if a person orders a dish and picks it up directly from the location to take away or eat there.
 
-
-**1/10/2025:**
-Por acá la reunión de un poco más exhaustiva, ya que el equipo estuvo acomodando un poco los mockups, el cual se utiliza como referencia a la hora del desarrollo. Se estuvo trabajando más que todo en la parte de las órdenes, ya que todavía quedaban puntos pendientes por resolver. Después de un breve tiempo, se tuvo una idea más clara a desarrollar, y ya de ahí se tenía el punto de partida para empezar con pie derecho lo que hacía falta.
-Para ese entonces se concluyó que se iba a empezar a desarrollar la lógica para la sección de los pedidos y también una sección de domicilios. Se tratará de tener estas actualizaciones listas, o al menos en su gran mayoría, para el siguiente sprint.
-
+**10/01/2025:**
+This meeting was a bit more thorough, as the team was fine-tuning the mockups, which are used as a reference during development. The work was mostly on the orders section, as there were still some outstanding points to resolve. After a short time, a clearer idea for development emerged, and from there, we had a starting point to get started on the right foot with what was needed.
+At that point, it was decided to begin developing the logic for the orders section and also a delivery section. The goal will be to have these update lists, or at least the vast majority of them, ready for the next sprint.
 
 **15/10/2025:**
-Para esta semana, ya se tenía la mayor parte del trabajo acordado previamente, la sección de pedidos contenía las funcionalidades que se habían acordado, de pronto habían algunos puntos a mejorar, pero era más que todo por estilo, para hacerlo más completo, pero de resto, se cumplía bien con los requisitos establecidos. Por parte de Zonas Domicilio, también se tenía un buen adelanto para ello, solo que para este sprint, por cuestiones de tiempo, no se pudo combinar para los pedidos, pero esa será una tarea para la siguiente entrega.
+By this week, most of the previously agreed-upon work was completed. The work orders section contained the agreed-upon features. There were some areas that needed improvement, but mostly for style reasons, to make it more complete. Otherwise, the established requirements were met well. The Delivery Zone part was also making good progress on this; however, for this sprint, due to time constraints, it couldn't be combined with the work orders, but that will be a task for the next delivery.
 
+## 5.3. Retrospective
 
+**What should continue to be done?**
+It is considered that to continue making good progress with the project, good communication and organization must continue, in order to reach good agreements about how to do each part of the work and to properly distribute the workload for the sprints.
 
-## 5.3. Retrospectiva
+**What should we start doing?**
+At the moment, there is a clear idea of ​​how to continue the work. The essential thing would be to continue developing it as much as possible, to make it as complete as possible.
 
-**Qué se debe continuar haciendo?**
-Se considera que para seguir avanzando bien con el proyecto, se debe continuar con una buena comunicación y organzación, para así llegar a buenos acuerdos acerca de cómo hacer cada parte del trabajo, y repartir bien la carga de tareas a desarrollar para los sprints.
+**What should we stop doing?**
+So far, no negative actions or habits have been noticed that have affected the project's progress. It is considered that the work has been very well done, and the tasks have been completed and the objectives set have been met.
 
+# 6. Sprint Review
+Based on the meeting held with the professor on **10/15/2025**, the professor was asked to show the project progress and any updates that had been made. The professor said the work was on track and looked pretty good.
+Also, based on his experience, he was able to make several recommendations for improving the project, including readjusting the order count each time a new one is created and the status of each order, whether for home delivery or local delivery. This last part refers to indicating whether the order is pending or has already been paid.
 
-**Qué debemos empezar a hacer?**
-Por los momentos se tiene una idea clara de cómo continuar con el trabajo. Lo esencial sería seguir desarrollándolo la más que se pueda, para dejarlo lo más completo posible
-
-
-**Qué debemos dejar de hacer?**
-Por los momentos no se ha notado una acción o hábito negativo que ha perjudicado el avance del proyecto. Se considera que se ha trabajado muy bien, y se ha podido desarrollar las tareas y cumplir con los objetivos planteados.
-
-
-# 6. Revisión del sprint
-Con base a la reunión que se tuvo con el profesor el día **15/10/2025**, se le puso enseñar al docente lo que se llevaba del proyecto y las actualizaciones que se habían realizado. El profe dijo que el trabajo iba por muy buen camino y que se veía bastante bien. 
-Y también, con base a su experiencia, pudo hacer varias recomendaciones para el mejoramiento del trabajo, entre los cuales se encuentra el reajuste del conteo de órdenes cada vez que se va creando una nueva y el estado de cada orden, ya sea de domicilio o del local. Esta última parte se refiere a colocar si la orden está pendiente o si ya se pagó.
-
-Estos ajustes se implementarán para la siguiente entrega, y también se le agradece mucho al profesor por hacer esta retroalimentación del proyecto, para así seguir mejorando cada día y poder entrega una solución mucho más efectiva.
+These adjustments will be implemented for the next delivery. We would also like to thank the professor for providing this feedback on the project, allowing us to continue improving every day and deliver a much more effective solution.
