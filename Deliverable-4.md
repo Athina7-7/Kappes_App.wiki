@@ -73,7 +73,7 @@
 
 
 # 5. Video
-
+https://youtu.be/n9eSF_eZnTI
 
 # 6. Project Management
 ## 6.1. Backlog
