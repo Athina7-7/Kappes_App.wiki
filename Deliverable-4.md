@@ -78,43 +78,43 @@ https://youtu.be/n9eSF_eZnTI
 ## 6.1. Backlog
 ID | Requirement with acceptance criteria | Task | Status | Responsible Individuals |
 |---|---|---|---|---|
-B1 | Add Table label to Order | R20: WHEN the Administrator is creating an order and selects a specific table, THEN the system SHALL link the new order exclusively to that selected table... | DONE | Mariamny-Ramirez
-B2 | Reports Management | R12: WHEN the Administrator requests a sales report for the day, THEN the system SHALL generate a report detailing all sales... | DONE | Athina7-7
-B3 | Adjust black tables (color issue) | R20: WHEN the Administrator is creating an order and selects a specific table... THEN the system SHALL link the new order exclusively to that selected table... (Visual indicator for blocking). | DONE | Mariamny-Ramirez
-B4 | Eliminate some notices | R8: WHEN the Administrator logs into the system, THEN the system SHALL display a Main Menu... (UX improvement/interface cleanup). | DONE | Mariamny-Ramirez
+B1 | Add Table label to Order | R20: WHEN the Administrator is creating an order and selects a specific table, THEN the system SHALL link the new order exclusively to that selected table.| DONE | Mariamny-Ramirez
+B2 | Reports Management | R12: WHEN the Administrator requests a sales report for the day, THEN the system SHALL generate a report detailing all sales. | DONE | Athina7-7
+B3 | Adjust black tables (color issue) | R20: WHEN the Administrator is creating an order and selects a specific table THEN the system SHALL link the new order exclusively to that selected table (Visual indicator for blocking). | DONE | Mariamny-Ramirez
+B4 | Eliminate some notifications | R8: WHEN the Administrator logs into the system, THEN the system SHALL display a Main Menu (UX improvement/interface cleanup). | DONE | Mariamny-Ramirez
 B5 | Create Payment filtering | R11: WHEN the Administrator accesses the sales type visualization area, THEN the system SHALL display a comprehensive list of all registered sales types. (Extension of visualization/filtering). | DONE | Mariamny-Ramirez
 B6 | Prevent Table deletion if it has an order | R14: WHEN the Administrator selects an existing table and confirms the action to delete it, THEN the system SHALL remove the table record from the system. (Safety condition for deletion). | DONE | Mariamny-Ramirez
-B7 | High-Level Design Modification | R18: WHEN any operation occurs in the system, THEN the system SHALL store the information... in a Database... (Application structure to support the requirement). | DONE | Athina7-7
-B8 | Design and base structure - Menu | R8: WHEN the Administrator logs into the system, THEN the system SHALL display a Main Menu... | DONE | Athina7-7
-B9 | Data and Persistence Management | R18: WHEN any operation occurs in the system, THEN the system SHALL store the information... in a Database... | DONE | Athina7-7
-B10 | Connection of order management interface with database | R18: WHEN any operation occurs in the system... THEN the system SHALL store the information... in a Database... | DONE | Mariamny-Ramirez
-B11 | Merge of Registration and Login Branch | R17: WHEN a User attempts to access a system function, THEN the system SHALL check the user's role... (Enables the roles requirement by unifying access code). | DONE | Athina7-7
+B7 | High-Level Design Modification | R18: WHEN any operation occurs in the system, THEN the system SHALL store the information in a Database (Application structure to support the requirement). | DONE | Athina7-7
+B8 | Design and base structure - Menu | R8: WHEN the Administrator logs into the system, THEN the system SHALL display a Main Menu | DONE | Athina7-7
+B9 | Data and Persistence Management | R18: WHEN any operation occurs in the system, THEN the system SHALL store the information in a Database.| DONE | Athina7-7
+B10 | Connection of order management interface with database | R18: WHEN any operation occurs in the system THEN the system SHALL store the information in a Database| DONE | Mariamny-Ramirez
+B11 | Merge of Registration and Login Branch | R17: WHEN a User attempts to access a system function, THEN the system SHALL check the user's role (Enables the roles requirement by unifying access code). | DONE | Athina7-7
 B12 | Product and Inventory Management | R9: WHEN the Administrator accesses the inventory/product management section, THEN the system SHALL display a list showing all currently registered products. | DONE | Nathalia Cardoza
-B13 | Delivery Management | R5: WHEN the system starts up... THEN the system SHALL default the "Delivery" sales type... | DONE | Nathalia Cardoza
-B14 | Creation of data model diagram | R18: WHEN any operation occurs in the system... THEN the system SHALL store the information... in a Database... (Documentation task for the requirement). | DONE | Athina7-7
-B15 | Connection of login interface with database | R18: WHEN any operation occurs in the system... THEN the system SHALL store the information... in a Database... | DONE | Mariamny-Ramirez
-B16 | Connection of registration interface with database | R18: WHEN any operation occurs in the system... THEN the system SHALL store the information... in a Database... | DONE | Nathalia Cardoza
-B17 | Creation of components diagram | R8: WHEN the Administrator logs into the system, THEN the system SHALL display a Main Menu... (Documentation task of the system structure). | DONE | Nathalia Cardoza
-B18 | Creation of functional requirements diagram | R13: WHEN the Administrator chooses to modify or delete an existing Product, Sales Type, or Order, THEN the system SHALL update or remove the corresponding record... (Documentation task). | DONE | Athina7-7
-B19 | Flow and styles design | R7: WHEN the User is creating an order and interacts with the selection fields... THEN the system SHALL display the options to facilitate rapid selection... (UX/UI task). | DONE | Athina7-7
-B20 | Connection of Product and Inventory Management interface with database | R18: WHEN any operation occurs in the system... THEN the system SHALL store the information... in a Database... | DONE | Nathalia Cardoza
-B21 | Creation of deployment diagram | R18: WHEN any operation occurs in the system... THEN the system SHALL store the information... in a Database... (Infrastructure documentation task). | DONE | Mariamny-Ramirez
-B22 | Connection of table management interface with database | R18: WHEN any operation occurs in the system... THEN the system SHALL store the information... in a Database... | DONE | Mariamny-Ramirez
-B23 | Creation of Registration | R17: WHEN a User attempts to access a system function, THEN the system SHALL check the user's role... (Implements the basis for role verification). | DONE | Nathalia Cardoza
-B24 | Creation of Login | R17: WHEN a User attempts to access a system function, THEN the system SHALL check the user's role... (Implements the basis for role verification). | DONE | Mariamny-Ramirez
-B25 | Define logo and brand identity | R8: WHEN the Administrator logs into the system, THEN the system SHALL display a Main Menu... (Design and branding task). | DONE | Full Team
-B26 | Table Management | R1: WHEN the Administrator selects the option to create a new table and provides the necessary details, THEN the system SHALL register the new table... | DONE | Mariamny-Ramirez
-B27 | Add interactivity logic in the .js file | R7: WHEN the User is creating an order and interacts with the selection fields... THEN the system SHALL display the options to facilitate rapid selection... (Frontend logic for interaction). | DONE | Mariamny-Ramirez
-B28 | Adjust order numbering | R21: WHEN the Administrator creates an order, THEN the system SHALL provide selection fields... to optimize the speed and efficiency of the process. (Efficiency improvement in order management). | DONE | Mariamny-Ramirez
-B29 | Make the Order No. visible in the front but not saved in the db | R21: WHEN the Administrator creates an order... THEN the system SHALL provide selection fields... to optimize the speed and efficiency of the process. (Efficiency improvement/data design). | DONE | Mariamny-Ramirez
-B30 | Add pending or paid label to each order | R21: WHEN the Administrator creates an order... THEN the system SHALL provide selection fields... to optimize the speed and efficiency of the process. (Improvement of visual order information). | DONE | Mariamny-Ramirez
-B31 | Implement day counter reset | R12: WHEN the Administrator requests a sales report for the day... THEN the system SHALL generate a report... (Necessary for the daily report). | DONE | Mariamny-Ramirez
-B32 | Implement creation of Delivery Orders | R19: WHEN the Administrator initiates a new order, THEN the system SHALL present all available sales types for selection... (Implements creation under that type). | DONE | Mariamny-Ramirez
-B33 | Orders Management | R13: WHEN the Administrator chooses to modify or delete an existing Product, Sales Type, or Order, THEN the system SHALL update or remove the corresponding record... | DONE | Mariamny-Ramirez
-B34 | Adjust search bar: Table No. | R20: WHEN the Administrator is creating an order and selects a specific table... THEN the system SHALL link the new order exclusively to that selected table... (Improvement of table order management). | DONE | Mariamny-Ramirez
-B35 | With tables - Orders | R20: WHEN the Administrator is creating an order and selects a specific table, THEN the system SHALL link the new order exclusively to that selected table... | DONE | Mariamny-Ramirez
-B36 | Payment Method | R12: WHEN the Administrator requests a sales report for the day... THEN the system SHALL generate a report detailing all sales... (Necessary for the sales report). | DONE | Mariamny-Ramirez
-B37 | Tables and Delivery Filter | R19: WHEN the Administrator initiates a new order, THEN the system SHALL present all available sales types for selection... (Improvement of sales type management). | DONE | Mariamny-Ramirez
+B13 | Delivery Management | R5: WHEN the system starts up THEN the system SHALL default the "Delivery" sales type | DONE | Nathalia Cardoza
+B14 | Creation of data model diagram | R18: WHEN any operation occurs in the system THEN the system SHALL store the information in a Database (Documentation task for the requirement). | DONE | Athina7-7
+B15 | Connection of login interface with database | R18: WHEN any operation occurs in the system THEN the system SHALL store the information in a Database | DONE | Mariamny-Ramirez
+B16 | Connection of registration interface with database | R18: WHEN any operation occurs in the system THEN the system SHALL store the information in a Database | DONE | Nathalia Cardoza
+B17 | Creation of components diagram | R8: WHEN the Administrator logs into the system, THEN the system SHALL display a Main Menu (Documentation task of the system structure). | DONE | Nathalia Cardoza
+B18 | Creation of functional requirements diagram | R13: WHEN the Administrator chooses to modify or delete an existing Product, Sales Type, or Order, THEN the system SHALL update or remove the corresponding record (Documentation task). | DONE | Athina7-7
+B19 | Flow and styles design | R7: WHEN the User is creating an order and interacts with the selection fields THEN the system SHALL display the options to facilitate rapid selection (UX/UI task). | DONE | Athina7-7
+B20 | Connection of Product and Inventory Management interface with database | R18: WHEN any operation occurs in the system THEN the system SHALL store the information in a Database | DONE | Nathalia Cardoza
+B21 | Creation of deployment diagram | R18: WHEN any operation occurs in the system THEN the system SHALL store the information in a Database (Infrastructure documentation task). | DONE | Mariamny-Ramirez
+B22 | Connection of table management interface with database | R18: WHEN any operation occurs in the system THEN the system SHALL store the information in a Database | DONE | Mariamny-Ramirez
+B23 | Creation of Registration | R17: WHEN a User attempts to access a system function, THEN the system SHALL check the user's role (Implements the basis for role verification). | DONE | Nathalia Cardoza
+B24 | Creation of Login | R17: WHEN a User attempts to access a system function, THEN the system SHALL check the user's role (Implements the basis for role verification). | DONE | Mariamny-Ramirez
+B25 | Define logo and brand identity | R8: WHEN the Administrator logs into the system, THEN the system SHALL display a Main Menu (Design and branding task). | DONE | Full Team
+B26 | Table Management | R1: WHEN the Administrator selects the option to create a new table and provides the necessary details, THEN the system SHALL register the new table | DONE | Mariamny-Ramirez
+B27 | Add interactivity logic in the .js file | R7: WHEN the User is creating an order and interacts with the selection fields THEN the system SHALL display the options to facilitate rapid selection (Frontend logic for interaction). | DONE | Mariamny-Ramirez
+B28 | Adjust order numbering | R21: WHEN the Administrator creates an order, THEN the system SHALL provide selection fields to optimize the speed and efficiency of the process. (Efficiency improvement in order management). | DONE | Mariamny-Ramirez
+B29 | Make the Order No. visible in the front but not saved in the db | R21: WHEN the Administrator creates an order THEN the system SHALL provide selection fields to optimize the speed and efficiency of the process. (Efficiency improvement/data design). | DONE | Mariamny-Ramirez
+B30 | Add pending or paid label to each order | R21: WHEN the Administrator creates an order THEN the system SHALL provide selection fields to optimize the speed and efficiency of the process. (Improvement of visual order information). | DONE | Mariamny-Ramirez
+B31 | Implement day counter reset | R12: WHEN the Administrator requests a sales report for the day THEN the system SHALL generate a report (Necessary for the daily report). | DONE | Mariamny-Ramirez
+B32 | Implement creation of Delivery Orders | R19: WHEN the Administrator initiates a new order, THEN the system SHALL present all available sales types for selection (Implements creation under that type). | DONE | Mariamny-Ramirez
+B33 | Orders Management | R13: WHEN the Administrator chooses to modify or delete an existing Product, Sales Type, or Order, THEN the system SHALL update or remove the corresponding record. | DONE | Mariamny-Ramirez
+B34 | Adjust search bar: Table No. | R20: WHEN the Administrator is creating an order and selects a specific table THEN the system SHALL link the new order exclusively to that selected table (Improvement of table order management). | DONE | Mariamny-Ramirez
+B35 | With tables - Orders | R20: WHEN the Administrator is creating an order and selects a specific table, THEN the system SHALL link the new order exclusively to that selected table | DONE | Mariamny-Ramirez
+B36 | Payment Method | R12: WHEN the Administrator requests a sales report for the dayTHEN the system SHALL generate a report detailing all sales (Necessary for the sales report). | DONE | Mariamny-Ramirez
+B37 | Tables and Delivery Filter | R19: WHEN the Administrator initiates a new order, THEN the system SHALL present all available sales types for selection (Improvement of sales type management). | DONE | Mariamny-Ramirez
 
 
 
